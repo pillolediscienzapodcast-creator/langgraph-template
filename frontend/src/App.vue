@@ -1,7 +1,9 @@
-<script setup></script>
+<script setup lang="ts"></script>
 
 <template>
-  <main>
-    <h1>LangGraph Template</h1>
-  </main>
+  <div class="app">
+    <main class="app__content">
+      <router-view />
+    </main>
+  </div>
 </template>
